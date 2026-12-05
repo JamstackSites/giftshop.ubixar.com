@@ -1,10 +1,1 @@
-{
-  "name": "Magpie & Twine Gifts",
-  "description": "An independent gift and homewares shop with curated collections, pieces from independent makers, and every gift wrapped at the counter.",
-  "domain": "next-giftshop-gather.jamstacks.net",
-  "timeZone": "Europe/London",
-  "jamstacks": {
-    "siteId": "",
-    "cdnUrl": "https://cdn.jamstacks.net"
-  }
-}
+{"name":"Magpie \u0026 Twine Gifts","description":"An independent gift and homewares shop with curated collections, pieces from independent makers, and every gift wrapped at the counter.","domain":"","timeZone":"Europe/London","jamstacks":{"siteId":"","cdnUrl":""},"provisioningId":"7ec4d994897e4689b9552aee450dea31"}
