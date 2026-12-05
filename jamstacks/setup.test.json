@@ -1,0 +1,29 @@
+{
+  "domain": "wattleandseve.example",
+  "values": {
+    "name": "Wattle & Sève Gifts",
+    "timeZone": "Australia/Perth",
+    "description": "Discover stationery, playful keepsakes and useful things for the home at our independent shop. We stock small runs and hand-finish each parcel.",
+    "headline": "Find a keepsake. Make someone’s day.",
+    "introduction": "New from small studios and old-school printmakers, our shelves hold bright paper goods, handmade homewares and odd little finds. Bring a wish list or follow your curiosity.",
+    "email": "orders@wattleandseve.example",
+    "phone": "08 5550 0142",
+    "serviceArea": "WA",
+    "address": {
+      "streetAddress": "88 Hay Street",
+      "addressLocality": "Perth",
+      "addressRegion": "Western Australia",
+      "postalCode": "6000",
+      "addressCountry": "AU"
+    },
+    "hours": {
+      "monday": "10:00–16:00",
+      "tuesday": "10:00–18:00",
+      "wednesday": "12:00–18:00",
+      "thursday": "10:00–19:00",
+      "friday": "10:00–16:00",
+      "saturday": "",
+      "sunday": "12:00–15:00"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Curated gift shop",
+  "description": "A warm, block-printed theme for gift and homewares shops: a magpie's shop window, curated collections in a type-case cabinet with a who-it's-for filter, local makers as a postage-stamp album, an interactive wrapping counter that previews paper and ribbon on a parcel, live opening hours and a Jamstacks contact component for gift enquiries.",
+  "tech": "next",
+  "type": "giftshop",
+  "style": "gather",
+  "internal": false,
+  "components": [
+    "support-form"
+  ],
+  "configFile": "site.config.json",
+  "screenshots": {
+    "light": "jamstacks/home-light.jpg",
+    "dark": "jamstacks/home-dark.jpg",
+    "theme": {
+      "strategy": "media"
+    }
+  },
+  "setup": {
+    "path": "jamstacks/setup.json",
+    "sha256": "ae486395d668ce11975693a578d548f95dfd24cb4392aefbc66a778ab14234a9"
+  }
+}
